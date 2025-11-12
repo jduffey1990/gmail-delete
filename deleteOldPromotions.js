@@ -1,6 +1,6 @@
 function deleteOldPromotions(count = 0) {
   try {
-    count += 1
+    count = parseInt(count, 10) + 1;
     var batchSize = 100;
     var threads = GmailApp.search('category:promotions older_than:2y', 0, batchSize);
     
